@@ -11,7 +11,7 @@ To fix this error, add the following header in the headers tab:
 ```
 
 
-#Testing
+# Unit Testing
 
 ## To update the snapshot tests within the docker container run:
 ```
